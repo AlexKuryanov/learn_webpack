@@ -1,0 +1,29 @@
+{
+  "name": "webformyself-webpack",
+  "version": "1.0.0",
+  "description": "webpack project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "webpack --mode development",
+    "build": "webpack --mode production"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlexKuryanov/learn_webpack.git"
+  },
+  "keywords": [
+    "javascript",
+    "js",
+    "webpack"
+  ],
+  "author": "Alex Kuryanov",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AlexKuryanov/learn_webpack/issues"
+  },
+  "homepage": "https://github.com/AlexKuryanov/learn_webpack#readme",
+  "devDependencies": {
+    "webpack": "^5.37.0",
+    "webpack-cli": "^4.7.0"
+  }
+}
